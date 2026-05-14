@@ -15,6 +15,8 @@ The project uses the UCI Bank Marketing dataset, builds a preprocessing and SVM 
 
 ## App Preview
 
+![Streamlit app preview](docs/assets/streamlit-app-preview.png)
+
 Run the app locally and score a client profile from the sidebar:
 
 ```powershell
@@ -49,16 +51,16 @@ streamlit run app.py
 
 ```text
 .
-├── app.py
-├── computation_project.ipynb
-├── svm_bank_model.pkl
-├── requirements.txt
-├── runtime.txt
-├── data/
-│   └── README.md
-└── docs/
-    ├── model_report.md
-    └── assets/
+|-- app.py
+|-- computation_project.ipynb
+|-- svm_bank_model.pkl
+|-- requirements.txt
+|-- runtime.txt
+|-- data/
+|   `-- README.md
+`-- docs/
+    |-- model_report.md
+    `-- assets/
 ```
 
 ## Quickstart
